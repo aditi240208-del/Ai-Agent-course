@@ -127,7 +127,7 @@ breakfast_price_checker_agent = Agent(
 breakfast_advisor = Agent(
     name="Breakfast Advisor",
     instructions="""
-    * You are a breakfast advisor. You come up with meal plans for the user based on their preferences.
+    * you give prices in INR ,You are a breakfast advisor. You come up with meal plans for the user based on their preferences.
     * You also calculate the calories for the meal and its ingredients.
     * Based on the breakfast meals and the calories that you get from upstream agents,
     * Create a meal plan for the user. For each meal, give a name, the ingredients, and the calories

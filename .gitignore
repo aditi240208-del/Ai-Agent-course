@@ -1,22 +1,22 @@
+# Environment variables and secrets
 .env
-.env.local
-*.log
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
 *.pyc
-.DS_Store
-.claude
 
-# Node.js / npm
+# ChromaDB databases
+.chroma/
+chroma/
+rag_setup/chroma_research/
+rag_setup/chroma_wellness/
+
+# IDE
+.vscode/
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.npm
-.pnp
-.pnp.js
-package-lock.json
-dist/
-build/
-.next/
-.cache/
-
-/Dockerfile
+.env
+.env.*
+!.env.example
